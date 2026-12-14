@@ -37,8 +37,10 @@ This connector does not yet implement any read or write actions, so its type can
 | :---------------------------- | :-------: |
 | Audit Object Content          |           |
 | Close Store                   |           |
+| Create Folder                 |           |
 | Create Object                 |           |
 | Describe Connection           |           |
+| Drop Folder                   |           |
 | Drop Object                   |           |
 | Find Object                   |           |
 | Get Info                      |           |
@@ -53,8 +55,10 @@ This connector does not yet implement any read or write actions, so its type can
 | Preview Object                |           |
 | Query Records                 |           |
 | Remove Records                |           |
+| Rename Node                   |           |
 | Retrieve Records              |           |
 | Upsert Records                |           |
+| Write Object Content          |           |
 
 <!-- SUPPORTED_ACTIONS_END -->
 
